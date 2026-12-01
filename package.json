@@ -1,0 +1,25 @@
+{
+  "name": "registro_energia",
+  "version": "1.0.0",
+  "description": "Site para o Registro do Consumo de Energia utilizando as ferramentas pré-estudadas no SENAI, como resulução de uma situação da aula 10 de pbe.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "energia",
+    "registro",
+    "consumo"
+  ],
+  "author": "Vitor Parisato",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.0"
+  }
+}
